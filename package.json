@@ -1,0 +1,11 @@
+{
+  "name": "savely",
+  "version": "1.0.0",
+  "description": "Savings goals that tell you what to put aside each month and the day you will get there. No account, no server, works offline.",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "start": "python3 -m http.server 8000"
+  }
+}
