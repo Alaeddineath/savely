@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#e4f3f1"/><stop offset="1" stop-color="#cfe9e5"/></linearGradient>
+    <linearGradient id="coin" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6cf63"/><stop offset="1" stop-color="#d9a024"/></linearGradient>
+  </defs>
+  <rect width="1280" height="400" rx="28" fill="url(#bg)"/>
+  <circle cx="1150" cy="60" r="140" fill="#0f6f6a" opacity=".07"/>
+
+  <!-- Title -->
+  <text x="80" y="170" font-size="84" font-weight="800" fill="#0f3e3b">Savely</text>
+  <text x="82" y="222" font-size="30" fill="#31585a">Save for what matters, on time.</text>
+  <text x="82" y="282" font-size="21" fill="#4d6e6f">What to put aside each month · when you will get there · one budget for every goal</text>
+  <text x="82" y="318" font-size="21" fill="#4d6e6f">52-week and envelope challenges · offline · English, Français, العربية</text>
+
+  <!-- Goal card -->
+  <g transform="translate(800 70)">
+    <rect width="400" height="260" rx="26" fill="#fff" stroke="#d9e3e1"/>
+    <rect width="400" height="8" rx="4" fill="#3c8fd0"/>
+    <rect x="26" y="34" width="52" height="52" rx="15" fill="#e2eef8"/>
+    <path d="M70 46L40 58l11 4 4 11 5-7.5 7.5 5z" fill="none" stroke="#3c8fd0" stroke-width="3.2" stroke-linejoin="round"/>
+    <text x="94" y="58" font-size="24" font-weight="700" fill="#17282a">Summer trip</text>
+    <text x="94" y="84" font-size="16" fill="#5a6c6d">by 1 July</text>
+    <rect x="290" y="40" width="86" height="28" rx="14" fill="#dcf1e3"/>
+    <text x="333" y="60" font-size="15" font-weight="700" fill="#23824f" text-anchor="middle">On track</text>
+    <rect x="26" y="116" width="348" height="14" rx="7" fill="#e6eeec"/>
+    <rect x="26" y="116" width="226" height="14" rx="7" fill="#3c8fd0"/>
+    <text x="26" y="164" font-size="18" fill="#17282a">78,000 of 120,000 DA</text>
+    <text x="374" y="164" font-size="18" font-weight="700" fill="#3c8fd0" text-anchor="end">65%</text>
+    <text x="26" y="200" font-size="16" fill="#5a6c6d">7,000 DA a month to make it</text>
+    <text x="26" y="232" font-size="16" fill="#0f6f6a" font-weight="600">At your pace: there on 12 June</text>
+  </g>
+
+  <!-- Coins -->
+  <g transform="translate(700 250)">
+    <ellipse cx="40" cy="96" rx="44" ry="12" fill="#b9831a"/>
+    <rect x="-4" y="70" width="88" height="26" fill="#d9a024"/>
+    <ellipse cx="40" cy="70" rx="44" ry="12" fill="url(#coin)"/>
+    <rect x="-4" y="44" width="88" height="26" fill="#d9a024"/>
+    <ellipse cx="40" cy="44" rx="44" ry="12" fill="url(#coin)"/>
+    <rect x="-4" y="18" width="88" height="26" fill="#d9a024"/>
+    <ellipse cx="40" cy="18" rx="44" ry="12" fill="url(#coin)"/>
+  </g>
+  <path d="M1222 334l9 18 18 9-18 9-9 18-9-18-18-9 18-9z" fill="#e0a92b"/>
+</svg>
